@@ -1,0 +1,6 @@
+{
+  "name": "MyLINC",
+  "description": "Digital Service Platform for the Language and Intercultural Institute (LINC) at Universitas Muhammadiyah Yogyakarta, providing language testing, training, translation, and verification services.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
